@@ -1,0 +1,48 @@
+.products{
+    position: relative;
+    z-index: -1;
+}
+
+.my-modle{
+    width: 500px;
+    height: 500px;
+    background-color: #fff;
+    position: absolute;
+    top: 20%;
+    left: 30%;
+    z-index: 1;
+}
+
+.my-modle img{
+    width: 500px;
+}
+
+
+
+.lefit-btn,.close-btn,.right-btn{
+    position: absolute;
+}
+
+.lefit-btn{
+    width: 30px;
+    border-radius: 5px;
+    background-color: rgb(122, 119, 119);
+    top: 49%;
+    left: 5%;
+}
+
+.right-btn{
+    width: 30px;
+    border-radius: 5px;
+ background-color: rgb(122, 119, 119);
+ left: 90%;
+   top: 49%;
+}
+
+.close-btn{
+    width: 30px;
+  border-radius:5px ;
+ background-color: rgb(122, 119, 119);
+ left:  92%;
+   top: 3%;
+}  
