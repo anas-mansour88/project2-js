@@ -1,6 +1,6 @@
 .products{
     position: relative;
-    z-index: -1;
+    
 }
 
 .my-modle{
@@ -11,6 +11,7 @@
     top: 20%;
     left: 30%;
     z-index: 1;
+    backdrop-filter:blur(10px);
 }
 
 .my-modle img{
@@ -19,11 +20,11 @@
 
 
 
-.lefit-btn,.close-btn,.right-btn{
+.left-btn,.close-btn,.right-btn{
     position: absolute;
 }
 
-.lefit-btn{
+.left-btn{
     width: 30px;
     border-radius: 5px;
     background-color: rgb(122, 119, 119);
